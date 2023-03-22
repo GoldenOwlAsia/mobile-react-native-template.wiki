@@ -3,7 +3,7 @@
 
 # Guide
 - [Theme](./Theme)
-- [Theme and DarkMode](./Theme-And_DarkMode)
+- [Theme and DarkMode](./Theme-And-DarkMode)
 - [Splash screen & loading data](./Splash-screen)
 - [Redux store](./Redux-store)
 - [Add a lang translation](./Add-a-lang-translation)
